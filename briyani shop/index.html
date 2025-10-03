@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biryani House</title>
+    <link rel="stylesheet" href="style2.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🐔TR Biryani</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#cart">Cart</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Delicious Biryani Delivered</h1>
+            <p>Authentic flavors | Fresh ingredients | Fast Delivery</p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+    </section>
+    <hr>
+    <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="item">
+                <img src="chicken.jpg" alt="Chicken Biryani" />
+                <h3>Chicken Biryani</h3>
+                <p>₹180</p>
+                <button onclick="addToCart('Chicken Biryani')">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="mutton.jpg" alt="Mutton Biryani" />
+                <h3>Mutton Biryani</h3>
+                <p>₹250</p>
+                <button onclick="addToCart('Mutton Biryani')">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="veg.jpg" alt="Veg Biryani" />
+                <h3>Veg Biryani</h3>
+                <p>₹150</p>
+                <button onclick="addToCart('Veg Biryani')">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="hydrabad.jpg" alt="Veg Biryani" />
+                <h3>hyderabad</h3>
+                <p>₹250</p>
+                <button onclick="addToCart('Veg Biryani')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+    <hr>
+
+    <section id="cart" class="cart-section">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+    </section>
+    <hr>
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>📞 +91 98765 43210</p>
+        <p>📍 Biryani Street, Cuddalore, Tamil Nadu</p>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Biryani House. All rights reserved.</p>
+    </footer>
+
+    <script src="script2.js"></script>
+</body>
+
+</html>
